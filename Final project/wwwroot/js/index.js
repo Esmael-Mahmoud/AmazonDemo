@@ -6,7 +6,6 @@ const chatHistory = [];
 const previousChats = []; // Store previous chats
 
 
-const OPENAI_API_KEY = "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";
 const OPENAI_CHAT_API_URL = "https://api.openai.com/v1/chat/completions";
 const OPENAI_EMBEDDING_API_URL = "https://api.openai.com/v1/embeddings";
 let selectedModel = "o1-mini"; // Default OpenAI chat model
@@ -19,7 +18,6 @@ async function callOpenAI(userMessage) {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
-            "Authorization": `Bearer ${OPENAI_API_KEY}`
         },
         body: JSON.stringify({
             model: selectedModel,

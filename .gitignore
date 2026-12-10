@@ -1,0 +1,46 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+publish/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# Secrets and local configuration
+appsettings.*.local.json
+appsettings.Production.json
+secrets.json
+*.env
+.env*
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.cache
+TestResults/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded files written at run time
+wwwroot/uploads/
